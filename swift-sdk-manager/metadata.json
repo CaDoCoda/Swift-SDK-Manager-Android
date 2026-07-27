@@ -1,0 +1,6 @@
+{
+  "name": "Swift SDK Manager",
+  "description": "Manage, test, scan, and switch .sdk add-ons with conflict detection and instant rollback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
